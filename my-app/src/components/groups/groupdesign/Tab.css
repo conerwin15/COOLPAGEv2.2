@@ -1,0 +1,60 @@
+.tabs-container {
+  width: 100%;
+  max-width: 800px; /* container won't exceed 800px on large screens */
+  margin: 20px auto; /* centers the container */
+  box-sizing: border-box;
+  padding: 0 10px; /* small padding for mobile */
+}
+
+.tab-header {
+  display: flex;
+  flex-wrap: wrap; /* wrap buttons on smaller screens */
+  justify-content: center;
+  gap: 10px; /* reduce gap for smaller screens */
+  border-bottom: 2px solid #ddd;
+}
+
+.tab-header button {
+  padding: 10px 16px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  font-size: 0.9rem; /* slightly smaller on mobile */
+  font-weight: 600;
+  color: #555;
+  transition: all 0.3s ease;
+  white-space: nowrap; /* prevent text wrap inside buttons */
+}
+
+.tab-header button:hover {
+  color: #79b8fa;
+}
+
+.tab-header button.active {
+  border-bottom: 3px solid #79b8fa;
+  color: #79b8fa;
+}
+
+.tab-content {
+  padding: 15px;
+  background: #fff;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  box-sizing: border-box;
+}
+
+/* Optional: smaller font and padding on very small screens */
+@media (max-width: 480px) {
+  .tab-header {
+    gap: 6px;
+  }
+
+  .tab-header button {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+
+  .tab-content {
+    padding: 10px;
+  }
+}

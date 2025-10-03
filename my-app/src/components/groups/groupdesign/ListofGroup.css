@@ -1,0 +1,91 @@
+/* Container for the list */
+.group-list2 {
+  display: grid;               /* grid layout */
+  grid-template-columns: 1fr;  /* single column only */
+  gap: 20px;                   /* space between cards */
+  padding: 20px;
+  margin: 10px;
+}
+
+/* Card container */
+.group-cardlist2 {
+  position: relative;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  text-align: left;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;                 /* stretch full width */
+  height: 200px;
+}
+
+.group-cardlist2:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.card-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+  padding: 7px;
+}
+
+/* Content */
+.card-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.card-content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 0 0 6px;
+  color: #222;
+}
+
+.card-content p {
+  flex-grow: 1;
+  font-size: 0.9rem;
+  color: #555;
+  margin: 0 0 12px;
+}
+
+/* Button */
+.details-btn {
+  background: transparent;
+  color: #79b8fa;
+  border: 1px solid #79b8fa;
+  padding: 8px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.3s, color 0.3s;
+  align-self: flex-start;
+}
+
+.details-btn:hover {
+  background: #79b8fa;
+  color: #fff;
+}
+
+/* Footer (date) */
+.posted-date {
+  font-size: 0.8rem;
+  color: #888;
+  text-align: right;
+  margin-top: auto;
+}
+
+/* Responsive tweaks */
+@media (max-width: 600px) {
+  .card-image img {
+    height: 140px;
+  }
+}
